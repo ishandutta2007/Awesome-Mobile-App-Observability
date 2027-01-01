@@ -1,6 +1,6 @@
 # Awesome-Mobile-App-Observability
 
-# Top Mobile App Observability Ecosystem
+## Top Mobile App Observability Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Crash Reporting, Real User Monitoring & Self-Hosted Mobile Telemetry*  
