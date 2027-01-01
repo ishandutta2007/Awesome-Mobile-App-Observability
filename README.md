@@ -51,28 +51,28 @@ The global mobile application performance monitoring (APM) and observability mar
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ACRA (Application Crash Reports for Android)](https://github.com/ACRA/acra)** [![GitHub stars](https://img.shields.io/github/stars/ACRA/acra?style=social&color=white)](https://github.com/ACRA/acra/stargazers)  
+- **[ACRA (Application Crash Reports for Android)](https://github.com/ACRA/acra)** [![GitHub_Stars](https://img.shields.io/github/stars/ACRA/acra?style=social&color=white)](https://github.com/ACRA/acra/stargazers)  
   Mature, open-source Android crash-reporting library that catches uncaught exceptions, gathers rich device/app context, and sends reports to any self-hosted backend (e.g., Acrarium). **Best for**: Android teams wanting full control over crash data without third-party SaaS lock-in.
 
-- **[PLCrashReporter](https://github.com/microsoft/plcrashreporter)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/plcrashreporter?style=social&color=white)](https://github.com/microsoft/plcrashreporter/stargazers)  
+- **[PLCrashReporter](https://github.com/microsoft/plcrashreporter)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/plcrashreporter?style=social&color=white)](https://github.com/microsoft/plcrashreporter/stargazers)  
   Reliable, in-process live crash-reporting framework for iOS, macOS, and tvOS maintained by Microsoft. Uses public APIs and DWARF/compact unwind data for accurate thread backtraces and powers many commercial mobile error-monitoring SDKs. **Best for**: iOS/Apple teams building custom or in-house crash collection pipelines.
 
-- **[Sentry Java / Android SDK](https://github.com/getsentry/sentry-java)** [![GitHub stars](https://img.shields.io/github/stars/getsentry/sentry-java?style=social&color=white)](https://github.com/getsentry/sentry-java/stargazers)  
+- **[Sentry Java / Android SDK](https://github.com/getsentry/sentry-java)** [![GitHub_Stars](https://img.shields.io/github/stars/getsentry/sentry-java?style=social&color=white)](https://github.com/getsentry/sentry-java/stargazers)  
   Official open-source Sentry SDK for Android, Java, and JVM—captures crashes, ANRs, performance traces, and breadcrumbs, and can export to self-hosted Sentry or compatible backends. **Best for**: Android teams using self-hosted Sentry or wanting battle-tested open-source instrumentation.
 
-- **[Sentry Cocoa SDK](https://github.com/getsentry/sentry-cocoa)** [![GitHub stars](https://img.shields.io/github/stars/getsentry/sentry-cocoa?style=social&color=white)](https://github.com/getsentry/sentry-cocoa/stargazers)  
+- **[Sentry Cocoa SDK](https://github.com/getsentry/sentry-cocoa)** [![GitHub_Stars](https://img.shields.io/github/stars/getsentry/sentry-cocoa?style=social&color=white)](https://github.com/getsentry/sentry-cocoa/stargazers)  
   Official open-source Sentry SDK for iOS, iPadOS, macOS, tvOS, watchOS, and visionOS—handles crash reporting, app start tracing, slow/frozen frames, and session replays. **Best for**: Apple platform teams using self-hosted Sentry.
 
-- **[Chromium Crashpad](https://github.com/chromium/crashpad)** [![GitHub stars](https://img.shields.io/github/stars/chromium/crashpad?style=social&color=white)](https://github.com/chromium/crashpad/stargazers)  
+- **[Chromium Crashpad](https://github.com/chromium/crashpad)** [![GitHub_Stars](https://img.shields.io/github/stars/chromium/crashpad?style=social&color=white)](https://github.com/chromium/crashpad/stargazers)  
   Google/Chromium's out-of-process client-side crash-reporting system (successor to Breakpad) for Android, macOS, Windows, and Linux. Captures post-mortem process states, memory, and stack traces with high fidelity. **Best for**: C/C++ and NDK-heavy mobile apps needing native crash dumps.
 
-- **[OpenTelemetry Swift](https://github.com/open-telemetry/opentelemetry-swift)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-swift?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-swift/stargazers)  
+- **[OpenTelemetry Swift](https://github.com/open-telemetry/opentelemetry-swift)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-swift?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-swift/stargazers)  
   Official OpenTelemetry API and SDK implementation for Swift and Apple platforms (iOS, macOS), supporting distributed traces, metrics, and logs via OTLP. **Best for**: iOS teams building vendor-neutral mobile observability on open standards.
 
-- **[OpenTelemetry Android](https://github.com/open-telemetry/opentelemetry-android)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-android?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-android/stargazers)  
+- **[OpenTelemetry Android](https://github.com/open-telemetry/opentelemetry-android)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-android?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-android/stargazers)  
   Official OpenTelemetry auto-instrumentation and Real User Monitoring (RUM) library for native Android apps—tracks lifecycle, ANRs, and network calls, exporting via OTLP. **Best for**: Android teams adopting vendor-neutral OpenTelemetry RUM.
 
-- **[Embrace Apple SDK](https://github.com/embrace-io/embrace-apple-sdk)** [![GitHub stars](https://img.shields.io/github/stars/embrace-io/embrace-apple-sdk?style=social&color=white)](https://github.com/embrace-io/embrace-apple-sdk/stargazers)  
+- **[Embrace Apple SDK](https://github.com/embrace-io/embrace-apple-sdk)** [![GitHub_Stars](https://img.shields.io/github/stars/embrace-io/embrace-apple-sdk?style=social&color=white)](https://github.com/embrace-io/embrace-apple-sdk/stargazers)  
   Embrace's open-source, OpenTelemetry-native mobile SDK for iOS—enables composable observability where user telemetry flows into OTLP-compatible backends like Honeycomb. **Best for**: iOS teams wanting OpenTelemetry-native mobile RUM.
 
 - **[scout_flutter](https://pub.dev/packages/scout_flutter)**  
@@ -113,3 +113,12 @@ Thank you for exploring **Awesome Mobile App Observability**! If you found this 
 
 **Made for mobile engineers, SREs, and product teams evaluating mobile app observability and crash reporting infrastructure.**  
 Let's make mobile observability choices more open, constraint-aware, and honestly scoped.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Mobile-App-Observability&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Mobile-App-Observability_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Mobile-App-Observability_growth.svg">
+  </picture>
+</a>
